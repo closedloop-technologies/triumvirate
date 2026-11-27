@@ -920,6 +920,54 @@
     "max_output_tokens": 128000
   },
   {
+    "model": "azure_ai/gpt-5.6-sol",
+    "provider": "azure_ai",
+    "input": 0.000004,
+    "output": 0.00002,
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "azure_ai/gpt-5.6-sol-2026-07-09",
+    "provider": "azure_ai",
+    "input": 0.000004,
+    "output": 0.00002,
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "azure_ai/gpt-5.6-terra",
+    "provider": "azure_ai",
+    "input": 0.000002,
+    "output": 0.000012,
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "azure_ai/gpt-5.6-terra-2026-07-09",
+    "provider": "azure_ai",
+    "input": 0.000002,
+    "output": 0.000012,
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "azure_ai/gpt-5.6-luna",
+    "provider": "azure_ai",
+    "input": 2E-7,
+    "output": 0.0000012,
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "azure_ai/gpt-5.6-luna-2026-07-09",
+    "provider": "azure_ai",
+    "input": 2E-7,
+    "output": 0.0000012,
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000
+  },
+  {
     "model": "azure_ai/gpt-5.5",
     "provider": "azure_ai",
     "input": 0.000005,
@@ -7636,7 +7684,7 @@
     "provider": "openai",
     "input": 0.000005,
     "output": 0.00003,
-    "max_input_tokens": 400000,
+    "max_input_tokens": 272000,
     "max_output_tokens": 128000
   },
   {
@@ -10688,6 +10736,46 @@
     "max_output_tokens": 163840
   },
   {
+    "model": "resetdata/deepseek/deepseek-v4-flash",
+    "provider": "resetdata",
+    "input": 7.432E-8,
+    "output": 1.486E-7,
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 65536
+  },
+  {
+    "model": "resetdata/google/gemma-4-26b-a4b-it",
+    "provider": "resetdata",
+    "input": 6.054E-8,
+    "output": 3.328E-7,
+    "max_input_tokens": 262144,
+    "max_output_tokens": 8192
+  },
+  {
+    "model": "resetdata/qwen/qwen3-coder-30b-a3b-instruct",
+    "provider": "resetdata",
+    "input": 7.061E-8,
+    "output": 2.723E-7,
+    "max_input_tokens": 262144,
+    "max_output_tokens": 65536
+  },
+  {
+    "model": "resetdata/qwen/qwen3.8-27b",
+    "provider": "resetdata",
+    "input": 2.905E-7,
+    "output": 0.000002453,
+    "max_input_tokens": 262144,
+    "max_output_tokens": 32768
+  },
+  {
+    "model": "resetdata/zai/glm-5.3",
+    "provider": "resetdata",
+    "input": 0.000001189,
+    "output": 0.000003736,
+    "max_input_tokens": 524288,
+    "max_output_tokens": 32768
+  },
+  {
     "model": "sambanova/MiniMax-M2.7",
     "provider": "sambanova",
     "input": 6E-7,
@@ -12446,6 +12534,30 @@
     "output": 0,
     "max_input_tokens": 131072,
     "max_output_tokens": 8192
+  },
+  {
+    "model": "vertex_ai/meta/muse-wonder-1.0",
+    "provider": "vertex_ai",
+    "input": 0.000004,
+    "output": 0.00002,
+    "max_input_tokens": 1048576,
+    "max_output_tokens": null
+  },
+  {
+    "model": "vertex_ai/meta/muse-ember-1.0",
+    "provider": "vertex_ai",
+    "input": 1E-7,
+    "output": 5E-7,
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 524288
+  },
+  {
+    "model": "vertex_ai/meta/muse-spark-1.3",
+    "provider": "vertex_ai",
+    "input": 0.00000125,
+    "output": 0.00000425,
+    "max_input_tokens": 1048576,
+    "max_output_tokens": null
   },
   {
     "model": "vertex_ai/meta/llama-3.1-405b-instruct-maas",
@@ -19864,6 +19976,382 @@
     "max_output_tokens": 128000
   },
   {
+    "model": "perplexity_orchestrator/anthropic/claude-fable-5-2",
+    "provider": "perplexity_orchestrator",
+    "input": 0.000008,
+    "output": 0.00004,
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "perplexity_orchestrator/anthropic/claude-fable-5-1",
+    "provider": "perplexity_orchestrator",
+    "input": 0.00001,
+    "output": 0.00005,
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "perplexity_orchestrator/anthropic/claude-fable-5",
+    "provider": "perplexity_orchestrator",
+    "input": 0.00001,
+    "output": 0.00005,
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "perplexity_orchestrator/anthropic/claude-opus-5-5",
+    "provider": "perplexity_orchestrator",
+    "input": 0.000004,
+    "output": 0.00002,
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "perplexity_orchestrator/anthropic/claude-opus-5",
+    "provider": "perplexity_orchestrator",
+    "input": 0.000005,
+    "output": 0.000025,
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "perplexity_orchestrator/anthropic/claude-sonnet-5-5",
+    "provider": "perplexity_orchestrator",
+    "input": 0.000002,
+    "output": 0.00001,
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "perplexity_orchestrator/anthropic/claude-sonnet-5",
+    "provider": "perplexity_orchestrator",
+    "input": 0.000002,
+    "output": 0.00001,
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 64000
+  },
+  {
+    "model": "perplexity_orchestrator/anthropic/claude-haiku-5-5",
+    "provider": "perplexity_orchestrator",
+    "input": 1E-7,
+    "output": 5E-7,
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "perplexity_orchestrator/anthropic/claude-opus-4-8",
+    "provider": "perplexity_orchestrator",
+    "input": 0.000005,
+    "output": 0.000025,
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "perplexity_orchestrator/anthropic/claude-opus-4-7",
+    "provider": "perplexity_orchestrator",
+    "input": 0.000005,
+    "output": 0.000025,
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "perplexity_orchestrator/anthropic/claude-opus-4-6",
+    "provider": "perplexity_orchestrator",
+    "input": 0.000005,
+    "output": 0.000025,
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "perplexity_orchestrator/anthropic/claude-opus-4-5",
+    "provider": "perplexity_orchestrator",
+    "input": 0.000005,
+    "output": 0.000025,
+    "max_input_tokens": 200000,
+    "max_output_tokens": 64000
+  },
+  {
+    "model": "perplexity_orchestrator/anthropic/claude-sonnet-4-6",
+    "provider": "perplexity_orchestrator",
+    "input": 0.000003,
+    "output": 0.000015,
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 64000
+  },
+  {
+    "model": "perplexity_orchestrator/anthropic/claude-sonnet-4-5",
+    "provider": "perplexity_orchestrator",
+    "input": 0.000003,
+    "output": 0.000015,
+    "max_input_tokens": 200000,
+    "max_output_tokens": 64000
+  },
+  {
+    "model": "perplexity_orchestrator/anthropic/claude-haiku-4-5",
+    "provider": "perplexity_orchestrator",
+    "input": 0.000001,
+    "output": 0.000005,
+    "max_input_tokens": 200000,
+    "max_output_tokens": 64000
+  },
+  {
+    "model": "perplexity_orchestrator/openai/gpt-6.2-astra",
+    "provider": "perplexity_orchestrator",
+    "input": 0.000008,
+    "output": 0.00004,
+    "max_input_tokens": 872000,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "perplexity_orchestrator/openai/gpt-6.2-sol",
+    "provider": "perplexity_orchestrator",
+    "input": 0.000002,
+    "output": 0.00001,
+    "max_input_tokens": 872000,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "perplexity_orchestrator/openai/gpt-6.1-sol",
+    "provider": "perplexity_orchestrator",
+    "input": 0.000002,
+    "output": 0.00001,
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "perplexity_orchestrator/openai/gpt-6.1-terra",
+    "provider": "perplexity_orchestrator",
+    "input": 0.000001,
+    "output": 0.000005,
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "perplexity_orchestrator/openai/gpt-6-astra",
+    "provider": "perplexity_orchestrator",
+    "input": 0.00001,
+    "output": 0.00005,
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "perplexity_orchestrator/openai/gpt-6-sol",
+    "provider": "perplexity_orchestrator",
+    "input": 0.000002,
+    "output": 0.00001,
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "perplexity_orchestrator/openai/gpt-6-luna",
+    "provider": "perplexity_orchestrator",
+    "input": 1E-7,
+    "output": 5E-7,
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "perplexity_orchestrator/openai/gpt-5.6-sol",
+    "provider": "perplexity_orchestrator",
+    "input": 0.000004,
+    "output": 0.00002,
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "perplexity_orchestrator/openai/gpt-5.6-terra",
+    "provider": "perplexity_orchestrator",
+    "input": 0.000002,
+    "output": 0.000012,
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "perplexity_orchestrator/openai/gpt-5.6-luna",
+    "provider": "perplexity_orchestrator",
+    "input": 2E-7,
+    "output": 0.0000012,
+    "max_input_tokens": 272000,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "perplexity_orchestrator/openai/gpt-5.5",
+    "provider": "perplexity_orchestrator",
+    "input": 0.000005,
+    "output": 0.00003,
+    "max_input_tokens": 272000,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "perplexity_orchestrator/openai/gpt-5.4",
+    "provider": "perplexity_orchestrator",
+    "input": 0.0000025,
+    "output": 0.000015,
+    "max_input_tokens": 272000,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "perplexity_orchestrator/openai/gpt-5.4-mini",
+    "provider": "perplexity_orchestrator",
+    "input": 7.5E-7,
+    "output": 0.0000045,
+    "max_input_tokens": 272000,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "perplexity_orchestrator/openai/gpt-5.4-nano",
+    "provider": "perplexity_orchestrator",
+    "input": 2E-7,
+    "output": 0.00000125,
+    "max_input_tokens": 272000,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "perplexity_orchestrator/openai/gpt-5.3-codex",
+    "provider": "perplexity_orchestrator",
+    "input": 0.0000035,
+    "output": 0.000028,
+    "max_input_tokens": 272000,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "perplexity_orchestrator/openai/gpt-5.2",
+    "provider": "perplexity_orchestrator",
+    "input": 0.00000175,
+    "output": 0.000014,
+    "max_input_tokens": 272000,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "perplexity_orchestrator/openai/gpt-5.1",
+    "provider": "perplexity_orchestrator",
+    "input": 0.00000125,
+    "output": 0.00001,
+    "max_input_tokens": 272000,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "perplexity_orchestrator/openai/gpt-5",
+    "provider": "perplexity_orchestrator",
+    "input": 0.00000125,
+    "output": 0.00001,
+    "max_input_tokens": 272000,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "perplexity_orchestrator/openai/gpt-5-mini",
+    "provider": "perplexity_orchestrator",
+    "input": 2.5E-7,
+    "output": 0.000002,
+    "max_input_tokens": 272000,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "perplexity_orchestrator/openai/gpt-5-nano",
+    "provider": "perplexity_orchestrator",
+    "input": 5E-8,
+    "output": 4E-7,
+    "max_input_tokens": 272000,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "perplexity_orchestrator/google/gemini-3.8-flash",
+    "provider": "perplexity_orchestrator",
+    "input": 7.5E-7,
+    "output": 0.00000375,
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 65536
+  },
+  {
+    "model": "perplexity_orchestrator/google/gemini-3.7-flash",
+    "provider": "perplexity_orchestrator",
+    "input": 7.5E-7,
+    "output": 0.00000375,
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 65536
+  },
+  {
+    "model": "perplexity_orchestrator/google/gemini-3.6-flash",
+    "provider": "perplexity_orchestrator",
+    "input": 0.0000015,
+    "output": 0.0000075,
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 65536
+  },
+  {
+    "model": "perplexity_orchestrator/google/gemini-3.5-flash",
+    "provider": "perplexity_orchestrator",
+    "input": 0.0000015,
+    "output": 0.000009,
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 65536
+  },
+  {
+    "model": "perplexity_orchestrator/google/gemini-3.5-flash-lite",
+    "provider": "perplexity_orchestrator",
+    "input": 3E-7,
+    "output": 0.0000025,
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 65536
+  },
+  {
+    "model": "perplexity_orchestrator/xai/grok-4.7",
+    "provider": "perplexity_orchestrator",
+    "input": 0.000002,
+    "output": 0.000006,
+    "max_input_tokens": 500000,
+    "max_output_tokens": 500000
+  },
+  {
+    "model": "perplexity_orchestrator/xai/grok-4.6",
+    "provider": "perplexity_orchestrator",
+    "input": 0.000002,
+    "output": 0.000006,
+    "max_input_tokens": 500000,
+    "max_output_tokens": 500000
+  },
+  {
+    "model": "perplexity_orchestrator/xai/grok-4.5",
+    "provider": "perplexity_orchestrator",
+    "input": 0.000002,
+    "output": 0.000006,
+    "max_input_tokens": 500000,
+    "max_output_tokens": 65536
+  },
+  {
+    "model": "perplexity_orchestrator/perplexity/glm-5.3",
+    "provider": "perplexity_orchestrator",
+    "input": 0.0000014,
+    "output": 0.0000044,
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 131072
+  },
+  {
+    "model": "perplexity_orchestrator/perplexity/glm-5.3-flash",
+    "provider": "perplexity_orchestrator",
+    "input": 1.5E-7,
+    "output": 5E-7,
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 131072
+  },
+  {
+    "model": "perplexity_orchestrator/perplexity/deepseek-v4-pro-0813",
+    "provider": "perplexity_orchestrator",
+    "input": 0.00000132,
+    "output": 0.00000396,
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 131072
+  },
+  {
+    "model": "perplexity_orchestrator/perplexity/kimi-k3",
+    "provider": "perplexity_orchestrator",
+    "input": 0.000003,
+    "output": 0.000015,
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 131072
+  },
+  {
     "model": "us-gov.anthropic.claude-sonnet-5-5",
     "provider": "bedrock_converse",
     "input": 0.0000024,
@@ -20441,6 +20929,14 @@
   },
   {
     "model": "fireworks_ai/accounts/fireworks/models/deepseek-v4p1-flash-1017-us",
+    "provider": "fireworks_ai",
+    "input": 4.5E-7,
+    "output": 0.0000018,
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 393216
+  },
+  {
+    "model": "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-us",
     "provider": "fireworks_ai",
     "input": 4.5E-7,
     "output": 0.0000018,
@@ -24276,8 +24772,8 @@
     "provider": "azure_ai",
     "input": 0.0000023,
     "output": 0.0000115,
-    "max_input_tokens": 1048576,
-    "max_output_tokens": 1048576
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 262144
   },
   {
     "model": "global.openai.gpt-6.2-astra",
@@ -24344,6 +24840,22 @@
     "max_output_tokens": 128000
   },
   {
+    "model": "openrouter/deepseek/deepseek-v4-pro",
+    "provider": "openrouter",
+    "input": 9E-7,
+    "output": 0.0000015,
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 393216
+  },
+  {
+    "model": "openrouter/deepseek/deepseek-v4-flash",
+    "provider": "openrouter",
+    "input": 9E-8,
+    "output": 1.8E-7,
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 393216
+  },
+  {
     "model": "openrouter/openai/gpt-6-luna-decisions",
     "provider": "openrouter",
     "input": 1E-7,
@@ -24402,8 +24914,8 @@
   {
     "model": "together_ai/Qwen/Qwen4-Max",
     "provider": "together_ai",
-    "input": 0.00000105,
-    "output": 0.00000315,
+    "input": 0.0000015,
+    "output": 0.0000045,
     "max_input_tokens": 1000000,
     "max_output_tokens": 1000000
   },
@@ -29612,6 +30124,198 @@
     "provider": "together_ai",
     "input": 8.34E-7,
     "output": 0.000002501,
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 1048576
+  },
+  {
+    "model": "fireworks_ai/accounts/fireworks/routers/kimi-k3p1-pro-us",
+    "provider": "fireworks_ai",
+    "input": 0.0000025,
+    "output": 0.0000125,
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 131072
+  },
+  {
+    "model": "vertex_ai/gemini-4-neon-cyber-permissive",
+    "provider": "vertex_ai",
+    "input": 0.000003,
+    "output": 0.000015,
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 1048576
+  },
+  {
+    "model": "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "provider": "together_ai",
+    "input": 6E-7,
+    "output": 0.0000024,
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 1048576
+  },
+  {
+    "model": "gpt-6.2-astra-healthcare",
+    "provider": "openai",
+    "input": 0.000008,
+    "output": 0.00004,
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "gpt-6.2-sol-healthcare",
+    "provider": "openai",
+    "input": 0.000002,
+    "output": 0.00001,
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "gpt-6-astra-healthcare",
+    "provider": "openai",
+    "input": 0.00001,
+    "output": 0.00005,
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "gpt-6.1-sol-healthcare",
+    "provider": "openai",
+    "input": 0.000002,
+    "output": 0.00001,
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "fireworks_ai/accounts/fireworks/models/qwen4-max",
+    "provider": "fireworks_ai",
+    "input": 0.0000015,
+    "output": 0.0000045,
+    "max_input_tokens": 262144,
+    "max_output_tokens": null
+  },
+  {
+    "model": "fireworks_ai/accounts/fireworks/models/hy4-flash",
+    "provider": "fireworks_ai",
+    "input": 7E-8,
+    "output": 2.81E-7,
+    "max_input_tokens": 524288,
+    "max_output_tokens": null
+  },
+  {
+    "model": "huawei_maas/glm-5.3",
+    "provider": "huawei_maas",
+    "input": 0.0000014,
+    "output": 0.0000044,
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "huawei_maas/glm-5.2",
+    "provider": "huawei_maas",
+    "input": 0.0000014,
+    "output": 0.0000044,
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "huawei_maas/deepseek-v4.1-flash-1017",
+    "provider": "huawei_maas",
+    "input": 3E-7,
+    "output": 0.0000012,
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 384000
+  },
+  {
+    "model": "huawei_maas/deepseek-v4.1-flash",
+    "provider": "huawei_maas",
+    "input": 3E-7,
+    "output": 0.0000012,
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 384000
+  },
+  {
+    "model": "us-gov.openai.gpt-5.6-cyber",
+    "provider": "bedrock_converse",
+    "input": 0.000016875,
+    "output": 0.00010125,
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "xai/grok-4.7-latest",
+    "provider": "xai",
+    "input": 0.000002,
+    "output": 0.000006,
+    "max_input_tokens": 500000,
+    "max_output_tokens": 500000
+  },
+  {
+    "model": "xai/grok-4.6-latest",
+    "provider": "xai",
+    "input": 0.000002,
+    "output": 0.000006,
+    "max_input_tokens": 500000,
+    "max_output_tokens": 500000
+  },
+  {
+    "model": "fireworks_ai/accounts/fireworks/models/inkling-2-small",
+    "provider": "fireworks_ai",
+    "input": 3E-7,
+    "output": 0.000001,
+    "max_input_tokens": 1048576,
+    "max_output_tokens": null
+  },
+  {
+    "model": "fireworks_ai/accounts/fireworks/routers/glm-5p3-flex",
+    "provider": "fireworks_ai",
+    "input": 7E-7,
+    "output": 0.0000022,
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-flex",
+    "provider": "fireworks_ai",
+    "input": 7.5E-8,
+    "output": 2.5E-7,
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 1048576
+  },
+  {
+    "model": "fireworks_ai/accounts/fireworks/models/glm-5p3-spot",
+    "provider": "fireworks_ai",
+    "input": 7E-7,
+    "output": 0.0000022,
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 128000
+  },
+  {
+    "model": "fireworks_ai/accounts/fireworks/routers/kimi-k3p1-pro-ultrafast",
+    "provider": "fireworks_ai",
+    "input": 0.000005,
+    "output": 0.000025,
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 131072
+  },
+  {
+    "model": "databricks/databricks-gemini-nano-banana-2-1",
+    "provider": "databricks",
+    "input": 0.00000187502,
+    "output": 0.00000937503,
+    "max_input_tokens": 131072,
+    "max_output_tokens": 32768
+  },
+  {
+    "model": "databricks/system.ai.gemini-4-neon",
+    "provider": "databricks",
+    "input": 0.000003,
+    "output": 0.000015,
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 1048576
+  },
+  {
+    "model": "databricks/databricks-kimi-k3-1-pro-fast",
+    "provider": "databricks",
+    "input": 0.00000199997,
+    "output": 0.00000999999,
     "max_input_tokens": 1048576,
     "max_output_tokens": 1048576
   }
