@@ -55,7 +55,7 @@ vi.mock('fs', async () => {
         },
     });
 
-    return {
+    const mocked = {
         ...actual,
         readFileSync: vi.fn().mockImplementation((filePath, _options) => {
             const fileName = typeof filePath === 'string' ? path.basename(filePath) : '';
@@ -94,6 +94,7 @@ vi.mock('fs', async () => {
             stat: vi.fn().mockResolvedValue({ mtime: new Date() }),
         },
     };
+    return { ...mocked, default: mocked };
 });
 
 // Mock LLM providers
@@ -140,7 +141,7 @@ describe('Task Planning Pipeline', () => {
         // Set up environment
         process.env['ANTHROPIC_API_KEY'] = 'test-key';
         // Use legacy providers instead of BAML for testing (BAML requires actual client)
-        process.env['USE_LEGACY'] = 'true';
+        vi.stubEnv('USE_BAML', 'false');
     });
 
     it('planAction should process summary.md and produce a task plan', async () => {

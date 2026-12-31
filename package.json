@@ -1,6 +1,6 @@
 {
     "name": "@justbuild/triumvirate",
-    "version": "0.4.16",
+    "version": "0.4.43",
     "description": "Run codebase reviews across OpenAI, Claude, and Gemini models.",
     "type": "module",
     "bin": {
@@ -15,7 +15,7 @@
         "README.md"
     ],
     "engines": {
-        "node": ">=20"
+        "node": ">=22.12.0"
     },
     "scripts": {
         "start": "node dist/triumvirate.js",
@@ -61,7 +61,8 @@
     "tsup": {
         "entry": [
             "src/bin/triumvirate.ts",
-            "src/bin/bash-complete.ts"
+            "src/bin/bash-complete.ts",
+            "src/utils/github-pr-comments.ts"
         ],
         "format": [
             "esm"
@@ -90,14 +91,14 @@
         "@types/node": "^25.2.3",
         "@typescript-eslint/eslint-plugin": "^8.56.0",
         "@typescript-eslint/parser": "^8.56.0",
-        "esbuild": "^0.27.2",
+        "esbuild": "^0.27.3",
         "eslint": "^9.39.2",
         "eslint-config-prettier": "^10.1.8",
         "eslint-plugin-import": "^2.32.0",
         "eslint-plugin-node": "^11.1.0",
         "husky": "^9.1.7",
         "lint-staged": "^16.2.7",
-        "prettier": "^3.7.4",
+        "prettier": "^3.8.1",
         "ts-node": "^10.9.2",
         "tsup": "^8.5.1",
         "tsx": "^4.21.0",

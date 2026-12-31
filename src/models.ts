@@ -109,7 +109,7 @@ export async function runModelReview(
     try {
         // Route to the appropriate BAML function based on provider
         const { provider } = parseModelSpec(modelName);
-        
+
         let response;
         if (provider === 'openai' || provider === 'openrouter' || provider === 'azure') {
             validateModelInput(prompt, provider);

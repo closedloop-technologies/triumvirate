@@ -44,7 +44,7 @@ for (const [file, phrases] of Object.entries(requiredPhrases)) {
 }
 
 const e2eScript = read('scripts/e2e-test.js');
-const embeddedFixture = e2eScript.match(/fs\.writeFileSync\([\s\S]*?`\n([\s\S]*?)\n  `\n    \);/);
+const embeddedFixture = e2eScript.match(/fs\.writeFileSync\([\s\S]*?`\n([\s\S]*?)\n {2}`\n {4}\);/);
 
 assert(embeddedFixture, 'Unable to locate generated e2e fixture body');
 assert(

@@ -2,36 +2,36 @@
 // Learn more at https://docs.boundaryml.com/docs/snippets/clients/overview
 
 // =============================================================================
-// Primary Providers - Match current triumvirate model defaults
+// Primary Providers - Match existing triumvirate models
 // =============================================================================
 
-// Claude (Anthropic) - latest Opus-tier model for complex reasoning and agentic coding
+// Claude (Anthropic) - Primary provider
 client<llm> Claude {
   provider anthropic
   retry_policy Exponential
   options {
-    model "claude-opus-4-8"
+    model "claude-opus-5"
     api_key env.ANTHROPIC_API_KEY
     max_tokens 4096
   }
 }
 
-// OpenAI flagship coding/reasoning model
+// OpenAI GPT-5.6
 client<llm> GPT4 {
   provider openai
   retry_policy Exponential
   options {
-    model "gpt-5.5"
+    model "gpt-5.6-sol"
     api_key env.OPENAI_API_KEY
   }
 }
 
-// Google Gemini premium coding/reasoning model
+// Google Gemini
 client<llm> Gemini {
   provider google-ai
   retry_policy Exponential
   options {
-    model "gemini-3.1-pro-preview"
+    model "gemini-3.5-flash"
     api_key env.GEMINI_API_KEY
   }
 }
