@@ -1,6 +1,6 @@
 /**
  * Smart Compression Module
- * 
+ *
  * Uses an LLM agent to intelligently select which files to include
  * when the codebase exceeds the token limit.
  */
@@ -49,14 +49,14 @@ export async function getCompressionRecommendation(
         );
 
         const recommendation = response.data;
-        
+
         // Validate and sanitize
         return {
-            includePatterns: Array.isArray(recommendation.includePatterns) 
-                ? recommendation.includePatterns 
+            includePatterns: Array.isArray(recommendation.includePatterns)
+                ? recommendation.includePatterns
                 : [],
-            excludePatterns: Array.isArray(recommendation.excludePatterns) 
-                ? recommendation.excludePatterns 
+            excludePatterns: Array.isArray(recommendation.excludePatterns)
+                ? recommendation.excludePatterns
                 : [],
             useCompression: Boolean(recommendation.useCompression),
             removeComments: Boolean(recommendation.removeComments),
@@ -76,7 +76,7 @@ function getDefaultRecommendation(
     tokenLimit: number
 ): CompressionRecommendation {
     const excludePatterns: string[] = [];
-    
+
     // Start with common large files to exclude
     const defaultExcludes = [
         'package-lock.json',

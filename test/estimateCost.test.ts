@@ -19,7 +19,7 @@ describe('estimateCost', () => {
         // and logs a warning
         const consoleSpy = vi.spyOn(console, 'warn').mockImplementation(() => {});
         const cost = estimateCost('unknown/provider', 1000, 1000);
-        
+
         // Default: input=$3/1M, output=$15/1M
         // 1000 * 0.000003 + 1000 * 0.000015 = 0.003 + 0.015 = 0.018
         expect(cost).toBeCloseTo(0.018, 5);

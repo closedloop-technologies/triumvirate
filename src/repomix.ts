@@ -8,10 +8,7 @@ import logUpdate from 'log-update';
 import pc from 'picocolors';
 import { pack } from 'repomix';
 
-import {
-    DEFAULT_REPOMIX_OPTIONS,
-    DEFAULT_REVIEW_OPTIONS,
-} from './utils/constants';
+import { DEFAULT_REPOMIX_OPTIONS, DEFAULT_REVIEW_OPTIONS } from './utils/constants';
 import { getCompressionRecommendation, type RepoOverview } from './utils/smart-compress.js';
 
 export interface RepomixResult {
@@ -42,9 +39,9 @@ export interface RepomixOptions {
     topFilesLen?: number;
     tokenCountEncoding?: string;
     // Smart compression options
-    task?: string;           // Review task to help agent prioritize files
-    agentModel?: string;     // Model to use for smart compression decisions
-    enableSmartCompress?: boolean;  // Enable agent-driven compression when over limit
+    task?: string; // Review task to help agent prioritize files
+    agentModel?: string; // Model to use for smart compression decisions
+    enableSmartCompress?: boolean; // Enable agent-driven compression when over limit
 }
 
 // We're not defining a RepomixConfig interface since we're using type assertions
@@ -251,9 +248,10 @@ export async function runRepomix({
                 exclude: [...(exclude || []), ...recommendation.excludePatterns],
                 diffOnly,
                 tokenLimit,
-                include: recommendation.includePatterns.length > 0 
-                    ? recommendation.includePatterns 
-                    : include,
+                include:
+                    recommendation.includePatterns.length > 0
+                        ? recommendation.includePatterns
+                        : include,
                 ignorePatterns,
                 style,
                 compress: recommendation.useCompression,
@@ -276,9 +274,7 @@ export async function runRepomix({
             console.warn(
                 `    Consider using --compress, --remove-comments, or --ignore to reduce size.`
             );
-            console.warn(
-                `    Proceeding with full codebase - some models may truncate input.`
-            );
+            console.warn(`    Proceeding with full codebase - some models may truncate input.`);
         }
 
         // Read the generated file to extract summary and structure
@@ -319,4 +315,3 @@ export async function runRepomix({
         );
     }
 }
-
